@@ -1,0 +1,36 @@
+{
+  "kind": "collectionType",
+  "collectionName": "subcriptions",
+  "info": {
+    "singularName": "subcription",
+    "pluralName": "subcriptions",
+    "displayName": "Subcription"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "startDate": {
+      "type": "date"
+    },
+    "endDate": {
+      "type": "date"
+    },
+    "isActive": {
+      "type": "boolean"
+    },
+    "plan": {
+      "type": "enumeration",
+      "enum": [
+        "Enumeration:",
+        "monthly",
+        "quarterly",
+        "annual"
+      ]
+    },
+    "price": {
+      "type": "float"
+    }
+  }
+}
